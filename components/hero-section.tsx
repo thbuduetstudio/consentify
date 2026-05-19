@@ -6,27 +6,27 @@ import { ArrowRight, CheckCircle2, Lock, MonitorSmartphone } from "lucide-react"
 const floatingCards = [
   {
     title: "Validation signée",
-    subtitle: "Document complet et horodaté",
+    subtitle: "Document horodaté",
     image: "/images/app-success.png",
-    className: "left-1 top-6 sm:left-0 sm:top-8 lg:-left-6 lg:top-10",
+    className: "left-0 top-4 sm:left-0 sm:top-8 lg:-left-6 lg:top-10",
   },
   {
     title: "Signature client",
-    subtitle: "Lecture, validation, signature",
+    subtitle: "Lecture & validation",
     image: "/images/app-signature.png",
-    className: "right-1 top-10 sm:right-0 sm:top-16 lg:-right-8 lg:top-20",
+    className: "right-0 top-10 sm:right-0 sm:top-16 lg:-right-8 lg:top-20",
   },
   {
-    title: "Documents & templates",
-    subtitle: "Types prêts à l’emploi",
+    title: "Templates",
+    subtitle: "Prêts à l’emploi",
     image: "/images/app-templates.png",
-    className: "left-2 bottom-12 sm:left-2 sm:bottom-10 lg:-left-8 lg:bottom-12",
+    className: "left-0 bottom-10 sm:left-2 sm:bottom-10 lg:-left-8 lg:bottom-12",
   },
   {
-    title: "Preuve générée",
-    subtitle: "PDF clair et archivable",
+    title: "Preuve PDF",
+    subtitle: "Claire & archivable",
     image: "/images/app-pdf.png",
-    className: "right-2 bottom-8 sm:right-2 sm:bottom-4 lg:-right-6 lg:bottom-8",
+    className: "right-0 bottom-4 sm:right-2 sm:bottom-4 lg:-right-6 lg:bottom-8",
   },
 ]
 
@@ -54,8 +54,7 @@ export function HeroSection() {
 
             <p className="mt-8 text-pretty text-lg leading-relaxed text-muted-foreground sm:text-xl">
               Signatures, validations, photos, suivi et historique client.
-              Consentify centralise chaque étape importante de votre relation
-              client.
+              Consentify centralise chaque étape importante de votre relation client.
             </p>
 
             <div className="mt-10 flex flex-col gap-4 sm:flex-row">
@@ -64,10 +63,7 @@ export function HeroSection() {
                 size="lg"
                 className="rounded-xl bg-primary px-8 py-6 text-base font-semibold text-primary-foreground shadow-xl shadow-primary/25 transition-all duration-300 hover:-translate-y-0.5 hover:bg-primary/90 hover:shadow-2xl hover:shadow-primary/30"
               >
-                <Link
-                  href="https://app.consentify.fr"
-                  className="flex items-center gap-2"
-                >
+                <Link href="https://app.consentify.fr" className="flex items-center gap-2">
                   Tester gratuitement
                   <ArrowRight className="h-5 w-5" />
                 </Link>
@@ -102,13 +98,13 @@ export function HeroSection() {
             </div>
           </div>
 
-          <div className="relative mx-auto h-[560px] w-full max-w-[660px] overflow-visible sm:h-[650px] lg:h-[720px]">
+          <div className="relative mx-auto flex min-h-[540px] w-full max-w-[660px] items-center justify-center overflow-visible sm:min-h-[650px] lg:min-h-[720px]">
             <div className="absolute inset-8 rounded-full bg-primary/10 blur-3xl" />
             <div className="absolute left-1/2 top-1/2 h-[390px] w-[390px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-primary/10 bg-[radial-gradient(circle,rgba(72,81,212,0.08),transparent_62%)] sm:h-[520px] sm:w-[520px]" />
 
-            <div className="absolute left-1/2 top-1/2 z-20 w-[235px] -translate-x-1/2 -translate-y-1/2 rotate-[3deg] sm:w-[310px]">
-              <div className="rounded-[2.5rem] bg-[#111] p-2 shadow-2xl shadow-foreground/25 ring-4 ring-primary/80 sm:rounded-[2.75rem]">
-                <div className="overflow-hidden rounded-[2rem] bg-[#111] sm:rounded-[2.25rem]">
+            <div className="relative z-20 w-[225px] rotate-[3deg] sm:w-[310px]">
+              <div className="rounded-[2.35rem] bg-[#111] p-2 shadow-2xl shadow-foreground/25 ring-4 ring-primary/80 sm:rounded-[2.75rem]">
+                <div className="overflow-hidden rounded-[1.9rem] bg-[#111] sm:rounded-[2.25rem]">
                   <Image
                     src="/images/app-fiche-client.png"
                     alt="Aperçu réel de l'application Consentify"
@@ -124,7 +120,7 @@ export function HeroSection() {
             {floatingCards.map((card) => (
               <div
                 key={card.title}
-                className={`absolute z-30 w-32 rounded-2xl border border-border/70 bg-white/95 p-2 shadow-xl shadow-foreground/[0.08] backdrop-blur-md sm:w-40 sm:p-3 ${card.className}`}
+                className={`absolute z-30 w-28 rounded-2xl border border-border/70 bg-white/95 p-2 shadow-xl shadow-foreground/[0.08] backdrop-blur-md sm:w-40 sm:p-3 ${card.className}`}
               >
                 <div className="mb-2 overflow-hidden rounded-xl border border-border/60 bg-muted/30">
                   <Image
@@ -132,22 +128,22 @@ export function HeroSection() {
                     alt={card.title}
                     width={180}
                     height={120}
-                    className="block h-16 w-full object-cover object-top sm:h-24"
+                    className="block h-14 w-full object-cover object-top sm:h-24"
                   />
                 </div>
-                <p className="text-[11px] font-bold leading-tight text-foreground sm:text-xs">
+                <p className="text-[10px] font-bold leading-tight text-foreground sm:text-xs">
                   {card.title}
                 </p>
-                <p className="mt-1 text-[10px] leading-snug text-muted-foreground sm:text-[11px]">
+                <p className="mt-1 text-[9px] leading-snug text-muted-foreground sm:text-[11px]">
                   {card.subtitle}
                 </p>
               </div>
             ))}
 
-            <div className="absolute left-[18%] top-[29%] h-px w-24 rotate-12 bg-gradient-to-r from-transparent via-primary/40 to-transparent sm:w-32" />
-            <div className="absolute right-[16%] top-[35%] h-px w-24 -rotate-12 bg-gradient-to-r from-transparent via-primary/40 to-transparent sm:w-32" />
-            <div className="absolute bottom-[28%] left-[17%] h-px w-24 -rotate-12 bg-gradient-to-r from-transparent via-primary/40 to-transparent sm:w-32" />
-            <div className="absolute bottom-[26%] right-[18%] h-px w-24 rotate-12 bg-gradient-to-r from-transparent via-primary/40 to-transparent sm:w-32" />
+            <div className="absolute left-[18%] top-[29%] hidden h-px w-32 rotate-12 bg-gradient-to-r from-transparent via-primary/40 to-transparent sm:block" />
+            <div className="absolute right-[16%] top-[35%] hidden h-px w-32 -rotate-12 bg-gradient-to-r from-transparent via-primary/40 to-transparent sm:block" />
+            <div className="absolute bottom-[28%] left-[17%] hidden h-px w-32 -rotate-12 bg-gradient-to-r from-transparent via-primary/40 to-transparent sm:block" />
+            <div className="absolute bottom-[26%] right-[18%] hidden h-px w-32 rotate-12 bg-gradient-to-r from-transparent via-primary/40 to-transparent sm:block" />
           </div>
         </div>
       </div>
